@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Walk the observatory · 2746: Orbital Observatory</title>
+<link rel="stylesheet" href="world.css?v=deck-controls-5">
+<main id="world">
+<canvas id="viewport" tabindex="0" aria-label="3D observatory. Use W A S D or the movement controls. Drag or use left and right arrows to look around. Press E near a station to open it."></canvas>
+<header class="world-head">
+<div class="world-brand"><a href="index.html?view=read" class="reader-link deck-reader-desktop">Read text &amp; data</a><p>2746: Orbital Observatory</p></div>
+<div class="deck-toolbar"><button id="deck-menu-toggle" class="deck-menu-toggle" type="button" aria-label="Observatory menu" aria-expanded="false" aria-controls="deck-actions"><span aria-hidden="true">☰</span><span>Menu</span></button>
+<nav id="deck-actions" class="world-actions" aria-label="Observatory controls"><button id="world-controls" type="button" aria-expanded="false" aria-controls="controls-tip">Controls</button><button id="directory-toggle" type="button" aria-expanded="false" aria-controls="station-directory">Station map</button><a href="index.html?view=read" class="reader-link deck-reader-mobile">Read text &amp; data</a></nav><button id="world-sound" class="deck-sound-desktop" type="button" aria-pressed="false">Sound: off</button></div>
+</header>
+<section class="world-label"><span>OBSERVATION DECK</span><h1>Walk the observatory</h1><p id="world-help">Drag to look · WASD to walk · E to enter a station.</p></section>
+<aside class="controls-tip" id="controls-tip" hidden aria-labelledby="controls-tip-title">
+<h2 id="controls-tip-title">Look, walk, explore</h2>
+<p><strong>Mouse:</strong> Click and hold, then drag to look around. Use WASD or the on-screen arrows to walk.</p>
+<p><strong>Phone:</strong> Drag to look. Tap the floor to walk there, or hold an on-screen arrow. Pinch-to-zoom is off on the deck.</p>
+<p>Start with <strong>Globe guide</strong> in front of you.</p>
+<div class="deck-sound-mobile"><button id="controls-sound" class="sound-switch" type="button" role="switch" aria-checked="false" aria-label="Ambient sound"><span>Ambient sound</span><span class="switch-track" aria-hidden="true"></span><span id="controls-sound-state" aria-hidden="true">Off</span></button><p id="controls-audio-status" class="audio-status" aria-live="polite">Soft synth ambience. Pauses during clips.</p></div>
+<button id="controls-got-it" type="button">Got it</button>
+</aside>
+<div class="reticle" aria-hidden="true">+</div>
+<section id="station-directory" class="directory" hidden aria-label="Station map">
+<h2>Choose a station</h2>
+<div id="station-list"></div><p>Use a shortcut or walk there yourself.</p>
+</section>
+<div class="world-bottom">
+<div class="pad" aria-label="Movement">
+<button type="button" data-move="left" aria-label="Strafe left">←</button><button type="button" data-move="forward" aria-label="Walk forward">↑</button><button type="button" data-move="back" aria-label="Walk backward">↓</button><button type="button" data-move="right" aria-label="Strafe right">→</button>
+</div>
+<div class="world-position"><span id="world-location" role="status">Starting at Station 01 · Globe</span><button id="world-interact" type="button">Globe guide</button></div>
+<div class="pad" aria-label="Camera"><button type="button" data-move="turn-left" aria-label="Look left">↶</button><button type="button" data-move="turn-right" aria-label="Look right">↷</button><button type="button" id="world-reset">Home</button></div>
+</div>
+<audio id="world-ambience" src="station-media/observatory-orbit-bed.mp3" preload="none" loop></audio>
+<dialog id="exhibit" aria-labelledby="exhibit-title">
+<div class="exhibit-head"><h2 id="exhibit-title">Research station</h2><div><button type="button" id="exhibit-show-guide" hidden>Station guide</button><button type="button" id="exhibit-close" autofocus>Back to the deck</button></div></div>
+<section id="station-guide" class="station-guide">
+<div><p class="guide-kicker">Start here</p><video id="station-clip" controls playsinline preload="metadata" aria-label="Captioned station intro"></video><p id="station-clip-status">Captioned intro · no audio</p></div>
+<div><p class="guide-kicker">What you’ll do</p><p id="station-goal"></p><ol id="station-steps"></ol><button type="button" id="station-open">Open station</button></div>
+</section>
+<iframe id="exhibit-frame" title="Research station" hidden></iframe>
+</dialog>
+<noscript><p class="unsupported">This walkthrough needs JavaScript. <a href="index.html#combined">Use the standalone research models</a>.</p></noscript>
+</main>
+<script src="world.js?v=deck-controls-5" defer></script>
+</html>

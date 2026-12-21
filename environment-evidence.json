@@ -1,0 +1,186 @@
+[
+  {
+    "id": "cfc",
+    "kind": "air",
+    "date": "1930s → 1985 → 1987 → 2005–2016",
+    "where": "Global emissions; Antarctic ozone observations",
+    "title": "CFCs → loss of protective ozone",
+    "driver": "CFC refrigerants entered commercial use in the 1930s. Scientists reported the Antarctic ozone hole in 1985; nations adopted the Montreal Protocol in 1987.",
+    "result": "Satellite measurements indicate about 20% less Antarctic winter ozone depletion from 2005 to 2016, alongside falling chlorine. The result is a change in seasonal depletion, not a 20% increase in all ozone.",
+    "scope": "An atmospheric chemical mechanism and response to intervention. The stratospheric ozone layer is not ground-level smog, a magnetic pole, or a spin-axis measurement.",
+    "sources": [
+      [
+        "NOAA CFC use history",
+        "https://gml.noaa.gov/hats/about/cfc.html"
+      ],
+      [
+        "NASA ozone history",
+        "https://science.nasa.gov/svs/a-brief-history-of-ozone/"
+      ],
+      [
+        "NASA Aura study and result",
+        "https://www.jpl.nasa.gov/news/nasa-sees-first-direct-proof-of-ozone-hole-recovery/"
+      ]
+    ]
+  },
+  {
+    "id": "ddt",
+    "kind": "food",
+    "date": "After 1945 → 1972",
+    "where": "United States food webs",
+    "title": "Pesticide use → food webs → bird reproduction",
+    "driver": "U.S. agricultural and commercial DDT use spread after World War II. EPA canceled most uses in 1972.",
+    "result": "DDE, a breakdown product that builds up through food webs, was linked experimentally to eggshell thinning in susceptible birds. Habitat loss and persecution also affected some populations.",
+    "scope": "This is evidence that an agricultural chemical can affect wildlife through a food chain. It is not an explanation for the radar migration results or a pole shift.",
+    "sources": [
+      [
+        "EPA regulatory history",
+        "https://www.epa.gov/archive/epa/aboutepa/ddt-regulatory-history-brief-survey-1975.html"
+      ],
+      [
+        "EPA review of field and experimental evidence",
+        "https://www.epa.gov/caddis/case-ddt-revisiting-impairment"
+      ]
+    ]
+  },
+  {
+    "id": "co2",
+    "kind": "air",
+    "date": "March 1958 → 2024",
+    "where": "Mauna Loa, Hawaii; climate effect is global",
+    "title": "Fossil carbon → atmospheric CO₂ → warming",
+    "driver": "Fossil fuel use adds carbon dioxide. Mauna Loa’s long-running direct measurement record started in March 1958; emissions did not start then.",
+    "result": "The record began near 315 parts per million. NOAA reports a 2024 annual average of about 425 parts per million at Mauna Loa.",
+    "scope": "This is CO₂, the long-lived greenhouse gas, not incomplete-combustion carbon monoxide (CO). Follow warming and ice redistribution to the separate spin measurements.",
+    "sources": [
+      [
+        "NOAA Mauna Loa measurements",
+        "https://gml.noaa.gov/ccgg/trends/"
+      ],
+      [
+        "NOAA CO₂ and climate overview",
+        "https://prod-01-asg-www-climate.woc.noaa.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide"
+      ]
+    ]
+  },
+  {
+    "id": "co",
+    "kind": "air",
+    "date": "1980–2025",
+    "where": "United States monitor network and emissions inventory",
+    "title": "Fuel combustion → carbon monoxide (CO)",
+    "driver": "Incomplete combustion produces CO. Vehicles and machinery are outdoor sources; the timing and exposure differ by location and fuel use.",
+    "result": "EPA reports an 88% decline in monitored outdoor CO concentrations and a 75% decline in estimated U.S. CO emissions since 1980. These are different measures and neither is a global or indoor trend.",
+    "scope": "This record tests the suggested increase, and it goes the other way for U.S. outdoor air over this period. It cannot be added to the CO₂ trend or used as a magnetic input.",
+    "sources": [
+      [
+        "EPA outdoor CO sources",
+        "https://www.epa.gov/co-pollution/basic-information-about-carbon-monoxide-co-outdoor-air-pollution"
+      ],
+      [
+        "EPA 1980–2025 national trends",
+        "https://www.epa.gov/air-trends/air-quality-national-summary"
+      ]
+    ]
+  },
+  {
+    "id": "nutrients",
+    "kind": "water",
+    "date": "Annual surveys since 1985 · July 2024 example",
+    "where": "Northern Gulf shelf",
+    "title": "Runoff → algae → low-oxygen water",
+    "driver": "Nitrogen and phosphorus from farms and other sources move down the watershed. As algae die and decompose, oxygen can be depleted in bottom waters.",
+    "result": "NOAA-supported surveys mapped roughly 6,705 square miles of bottom-water hypoxia in July 2024. Winds, storms, river flow, and water layering can alter any one year’s area.",
+    "scope": "This is a measured effect on aquatic habitat with weather and freshwater as competing influences on its size, not a magnetic signal.",
+    "sources": [
+      [
+        "NOAA 2024 Gulf hypoxia survey",
+        "https://coastalscience.noaa.gov/news/above-average-summer-2024-dead-zone-measured-in-gulf-of-mexico/"
+      ],
+      [
+        "NOAA nutrient pathway and measurement",
+        "https://www.noaa.gov/news-release/gulf-of-mexico-dead-zone-larger-than-average-scientists-find"
+      ]
+    ]
+  },
+  {
+    "id": "acid",
+    "kind": "water",
+    "date": "1989–1991 baseline → 2020–2022",
+    "where": "United States, especially the East",
+    "title": "Power-plant emissions → acid deposition",
+    "driver": "Sulfur dioxide and nitrogen oxides can form acids that reach soils and waters. The U.S. Acid Rain Program limited power-plant emissions after the 1990 Clean Air Act amendments.",
+    "result": "EPA reports wet sulfate deposition declined by more than 70% between the baseline and 2020–2022. Wet sulfate is one indicator of acid deposition.",
+    "scope": "A measured atmosphere-to-land and water pathway. Less deposition is not proof that every affected stream or soil has fully recovered.",
+    "sources": [
+      [
+        "EPA Acid Rain Program results",
+        "https://www.epa.gov/acidrain/acid-rain-program-results"
+      ]
+    ]
+  },
+  {
+    "id": "mercury",
+    "kind": "food",
+    "date": "USGS national stream assessment published 2014",
+    "where": "U.S. streams and aquatic food webs",
+    "title": "Mercury emissions and waste → sediment → fish",
+    "driver": "Coal combustion and mining are human sources alongside natural sources. Environmental processes can convert mercury into methylmercury in water and sediment.",
+    "result": "The USGS review documents accumulation of methylmercury in aquatic food webs. Predator fish often have higher concentrations than smaller prey.",
+    "scope": "A food-chain pathway with local environmental controls. The 2014 report is a study date, not a start date for contamination or one national trend.",
+    "sources": [
+      [
+        "USGS national streams assessment",
+        "https://pubs.usgs.gov/circ/1395/"
+      ]
+    ]
+  },
+  {
+    "id": "flint",
+    "kind": "water",
+    "date": "April 2014 source switch · 2013–2016 study data",
+    "where": "Flint, Michigan",
+    "title": "Water treatment → pipe corrosion → lead exposure",
+    "driver": "After the source switch, inadequate corrosion control let lead enter drinking water from plumbing. The city switched back in October 2015.",
+    "result": "Among tests of children under six, the share at or above the study’s historical cutoff rose from 3.1% before the switch to 5.0% in the early switch period. Test results are not a count of every child in Flint.",
+    "scope": "A local exposure study with a documented infrastructure mechanism, not a current guideline or an explanation for magnetic drift.",
+    "sources": [
+      [
+        "CDC Flint study and tables",
+        "https://www.cdc.gov/mmwr/volumes/65/wr/mm6525e1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "pfas",
+    "kind": "water",
+    "date": "2016–2021 samples · published 2023",
+    "where": "716 tap-water sites across the United States",
+    "title": "Industrial and consumer chemicals → tap-water detection",
+    "driver": "PFAS releases and waste sources can contaminate water. USGS compared samples from private wells and public supplies.",
+    "result": "The study estimated at least one tested PFAS could be detected in about 45% of U.S. drinking-water samples. Detection is not the same as exceeding a standard or estimating exposure at any specific tap.",
+    "scope": "A country-level estimate based on a sample, not a historical start date, health verdict, or universal trend.",
+    "sources": [
+      [
+        "USGS study and sampling details",
+        "https://pubs.usgs.gov/publication/70245600"
+      ]
+    ]
+  },
+  {
+    "id": "winds",
+    "kind": "interaction",
+    "date": "Late 20th century → around 2000 onward · published 2020",
+    "where": "Southern Hemisphere atmospheric circulation",
+    "title": "Ozone recovery → change in wind trends",
+    "driver": "Researchers compared observations and climate simulations to separate ozone recovery and other influences on circulation.",
+    "result": "They found ozone recovery following controls on ozone-depleting substances was the key driver of a pause in several Southern Hemisphere circulation trends, including a shift of the mid-latitude jet.",
+    "scope": "A documented interaction between atmospheric chemistry and winds, not a finding about the magnetic poles. The warming influence of rising greenhouse gases remains a separate driver.",
+    "sources": [
+      [
+        "Banerjee et al., Nature (2020)",
+        "https://doi.org/10.1038/s41586-020-2120-4"
+      ]
+    ]
+  }
+]

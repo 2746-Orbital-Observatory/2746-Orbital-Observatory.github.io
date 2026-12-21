@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Test chamber · 2746: Orbital Observatory</title><link rel="stylesheet" href="style.css"><main class="shell"><section id="combined" class="plate">
+<p class="kicker">Two ways to review the work</p><h2>Check the parts. Then compare the whole.</h2>
+<p>Every component remains available on its own. Start with the source and calculation you want to challenge, then return here to see what follows when the components are put on the same timeline.</p>
+<div class="joint-grid">
+<article class="sys-panel"><h3>1. Pole and spin</h3><p>Check the observed and modeled magnetic positions, the assumed route and rate, and the separate spin-coupling assumption.</p><a href="index.html#model" target="_blank" rel="noopener">Independent globe</a> · <a href="index.html#gravity" target="_blank" rel="noopener">Gravity and orbit</a></article>
+<article class="sys-panel"><h3>2. Snowfall</h3><p>Compare archived observations with the illustrative flurry line; reproduce the math from its starting values.</p><a href="maps/observed.html">Observed snowfall</a> · <a href="index.html#methods" target="_blank" rel="noopener">Calculation</a></article>
+<article class="sys-panel"><h3>3. Human impact</h3><p>Check the measured climate and spin effects, and keep the unmeasured magnetic acceleration separate.</p><a href="index.html#earth-system" target="_blank" rel="noopener">Earth-system measurements</a> · <a href="index.html#human-impact" target="_blank" rel="noopener">Rate sensitivity</a></article>
+<article class="sys-panel"><h3>4. Wildlife and event timing</h3><p>Check individual wildlife observations, solar events and Earth hazards, including missing matches and negative results.</p><a href="index.html#wildlife" target="_blank" rel="noopener">Wildlife register</a> · <a href="index.html#space-timeline" target="_blank" rel="noopener">Space and Earth register</a></article>
+<article class="sys-panel"><h3>5. Consequences for people</h3><p>Check the proposed consequences for farming, heating and migration. These are qualitative, not measured outputs from the globe.</p><a href="index.html#society" target="_blank" rel="noopener">Society scenario</a></article>
+<article class="sys-panel"><h3>6. Reproduce the result</h3><p>Recalculate on the same inputs, then test the hypothesis on independent records using a rule set before looking.</p><a href="index.html#repeat-test" target="_blank" rel="noopener">Repeatability protocol</a> · <a href="index.html#credits" target="_blank" rel="noopener">Source credits</a></article>
+</div>
+<h3>Combined comparison at one year</h3>
+<div class="joint-grid joint-controls">
+<div><label for="joint-year"><strong>Year</strong> <output for="joint-year" id="joint-year-label">2027</output></label><input id="joint-year" type="range" min="1831" max="2746" value="2027"><div class="wild-controls"><button type="button" data-jump="1977">1977</button><button type="button" data-jump="2027">2027</button><button type="button" data-jump="2123">2123</button><button type="button" data-jump="2746">2746</button></div></div>
+<div><label for="joint-spin"><strong>Assumed spin response</strong> <output for="joint-spin" id="joint-spin-label">0%</output></label><input id="joint-spin" type="range" min="0" max="100" value="0"><p><small>0% adds no magnetic-to-spin response; 100% is the original full what-if. This is not a fitted coefficient.</small></p></div>
+</div>
+<div class="joint-grid joint-results" aria-live="polite">
+<article class="sys-panel"><h3>Physical spin pole</h3><p id="joint-axis"></p></article>
+<article class="sys-panel"><h3>Flurry-line illustration</h3><p id="joint-snow"></p></article>
+<article class="sys-panel"><h3>Magnetic timeline</h3><p id="joint-mag"></p></article>
+</div>
+<p><a id="joint-globe" href="maps/animation.html?year=2027&amp;coupling=0">Open the globe at this year and response</a></p>
+<p class="note" id="joint-verdict" role="status"></p>
+<p><small>The combined view uses the original 1× magnetic rate. Climate, wildlife and hazard records are evidence to check separately, not multipliers that alter the equations. Independent reproduction of the arithmetic is different from confirming the forecast or proving the link.</small></p>
+<section class="sys-panel causal-check" id="causal-check" aria-labelledby="causal-title">
+<p class="kicker">Evidence check · part of the combined model</p>
+<h3 id="causal-title">What happened first? What connects them?</h3>
+<p>Sharing a place, a year, or a date range does not count as evidence of causation. If the date ranges overlap, the order is unknown unless separate records establish it. A confirmed order still does not prove a cause.</p>
+<label for="causal-case"><strong>Earth evidence to compare</strong></label>
+<select id="causal-case" aria-describedby="causal-rule">
+<option value="core">Surface change → magnetic pole drift</option>
+<option value="water">Groundwater pumping → spin-pole drift</option>
+<option value="snow">1977 Florida flurries → change in the 1949 snowfall record</option>
+</select>
+<p id="causal-rule"><small>These are evidence windows, not assumed exact onset dates. Different windows can change what you can rule out.</small></p>
+<dl class="cause-readout" aria-live="polite" aria-atomic="true">
+<div><dt>Records compared</dt><dd id="causal-records"></dd></div>
+<div><dt>What the dates show</dt><dd id="causal-order"></dd></div>
+<div><dt>What the evidence supports</dt><dd id="causal-link"></dd></div>
+<div><dt>What counts in the model</dt><dd id="causal-model"></dd></div>
+</dl>
+<p><a id="causal-source" href="https://eprints.whiterose.ac.uk/id/eprint/160366/">Review the source</a></p>
+<details><summary>Build a hypothesis without choosing the result</summary><p>Link each proposed step to a dated observation. Say what should happen next, where, and over what time span. Compare it against a baseline using known core processes, and check both against later records neither model used. Keep the outcome even if the proposed link adds nothing, acts in the opposite direction, or cannot be distinguished from other explanations.</p></details>
+<noscript><p>The date-window comparison requires JavaScript. Overlap does not establish event order or cause; no scenario controls are changed by this check.</p></noscript>
+</section>
+<script src="causal-check.js" defer></script>
+<script src="combined.js" defer></script>
+</section><p><a target="_blank" rel="noopener" href="index.html#combined">Open the standalone source view ↗</a></p></main>

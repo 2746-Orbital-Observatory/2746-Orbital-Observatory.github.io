@@ -1,0 +1,66 @@
+{
+  "warming": {
+    "link": "Human activity → warming",
+    "evidence": "Attributed",
+    "value": "+1.07 °C",
+    "interpretation": "Best estimate of human-caused global surface warming from 1850–1900 to 2010–2019; likely range 0.8 to 1.3 °C. The main driver was greenhouse-gas emissions.",
+    "source": "IPCC AR6, Working Group I, A.1.3",
+    "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+  },
+  "ice": {
+    "link": "Warming → land ice and sea level",
+    "evidence": "Observation-based estimate",
+    "value": "21.0 ± 1.9 mm",
+    "interpretation": "Greenland and Antarctic ice loss contributed this much to global mean sea level from 1992 to 2020. This is the combined ice-sheet contribution, not total sea-level rise or a claim that every millimeter had one cause.",
+    "source": "Otosaka and the IMBIE team, 2023",
+    "url": "https://essd.copernicus.org/articles/15/1597/2023/"
+  },
+  "coasts": {
+    "link": "Rising seas → coastal exposure",
+    "evidence": "Observed",
+    "value": "20 cm",
+    "interpretation": "Total global mean sea-level rise between 1901 and 2018 (15 to 25 cm). The IPCC found human influence very likely the main driver since at least 1971. Higher seas raise the baseline for coastal flooding; local exposure varies. Do not add this total to the ice-sheet contribution.",
+    "source": "IPCC AR6, Working Group I, A.1.7 and B.2.4",
+    "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+  },
+  "day": {
+    "link": "Redistributed ice and water → length of day",
+    "evidence": "Study estimate",
+    "value": "+1.33 ± 0.03 ms/century",
+    "interpretation": "Since 2000, this is the estimated trend in length of day attributable to climate-related mass redistribution. A rate expressed per century is not a century of new measurements or a magnetic-pole speed.",
+    "source": "Kiani Shahvandi et al., 2024",
+    "url": "https://doi.org/10.1073/pnas.2406930121"
+  },
+  "wobble": {
+    "link": "Groundwater pumping → spin pole",
+    "evidence": "Study estimate",
+    "value": "78.48 cm",
+    "interpretation": "The estimated contribution of groundwater depletion to movement of the rotational pole from 1993 to 2010. Pumping is a separate human activity from greenhouse warming. This is neither the total spin-pole movement nor a movement of magnetic north.",
+    "source": "Seo et al., 2023",
+    "url": "https://doi.org/10.1029/2023GL103509"
+  },
+  "upper": {
+    "link": "Upper atmosphere → magnetic readings",
+    "evidence": "Established, short term",
+    "value": "Temporary magnetic variation",
+    "interpretation": "Electrical currents in the ionosphere and magnetosphere can change local magnetic readings. NOAA separates these faster variations from long-term changes in the main magnetic field. This link does not assign the changes to human-caused warming.",
+    "source": "NOAA geomagnetism reference",
+    "url": "https://www.ncei.noaa.gov/products/geomagnetism-frequently-asked-questions"
+  },
+  "core": {
+    "link": "Liquid outer core → magnetic drift",
+    "evidence": "Study-supported mechanism",
+    "value": "Siberian drift explained by core-field changes",
+    "interpretation": "Changes in two magnetic regions at the core–mantle boundary explain much of the recent north magnetic pole movement studied. This finding concerns magnetic north, not the spin axis or a relocation forecast.",
+    "source": "Livermore, Finlay and Bayliff, 2020",
+    "url": "https://www.nature.com/articles/s41561-020-0570-9"
+  },
+  "gap": {
+    "link": "Human-caused warming → long-term magnetic drift?",
+    "evidence": "Open question",
+    "value": "No attributable rate established",
+    "interpretation": "The quantified spin changes do not supply a magnetic-drift rate. Test this proposed link with independent climate, Earth-orientation, and core-field records. Separate external magnetic variation and compare with a core-flow-only explanation before estimating any human contribution.",
+    "source": "Independent test protocol",
+    "url": "#repeat-test"
+  }
+}

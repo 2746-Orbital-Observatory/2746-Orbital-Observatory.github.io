@@ -1,0 +1,72 @@
+[
+  {
+    "category": "slow",
+    "evidence": "Supported association",
+    "case": "Loggerhead sea turtles",
+    "period_and_location": "1993–2011 · Atlantic coast of Florida",
+    "observation": "Nesting density shifted with changes in local coastal magnetic signatures: nests became more concentrated where signatures converged.",
+    "interpretation": "Gradual magnetic-field drift fits the nesting pattern. The study does not show that geographic movement of a magnetic dip pole alone was responsible.",
+    "citation": "Brothers and Lohmann, Current Biology (2015)",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25601546/"
+  },
+  {
+    "category": "slow",
+    "evidence": "Supported association",
+    "case": "Fraser River sockeye salmon",
+    "period_and_location": "56-year record · Vancouver Island, British Columbia",
+    "observation": "The fraction of returning salmon using the northern or southern passage varied with how closely each entrance’s magnetic field matched the Fraser River mouth.",
+    "interpretation": "Gradual field drift helped explain route choice; sea-surface temperature also explained variation. A regional magnetic signature is not the same measurement as a dip pole’s location.",
+    "citation": "Putman et al., Current Biology (2013)",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23394828/"
+  },
+  {
+    "category": "short",
+    "evidence": "Supported association",
+    "case": "Night-migrating birds",
+    "period_and_location": "1995–2018 · Central U.S. Great Plains",
+    "observation": "At 37 radar stations, night migration was 9–17% less intense during severe geomagnetic disturbance, after accounting for weather and timing.",
+    "interpretation": "Short-lived space weather was linked to fewer birds migrating, not to a mass reversal or long-term pole drift.",
+    "citation": "Gulson-Castillo et al., PNAS (2023)",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10589677/"
+  },
+  {
+    "category": "short",
+    "evidence": "Possible navigation effect",
+    "case": "Gray whales",
+    "period_and_location": "1985–2018 · U.S. Pacific coast",
+    "observation": "A comparison of 186 live strandings found a greater likelihood on days with high solar radio-frequency noise.",
+    "interpretation": "The noise association is consistent with navigation disruption, but does not show that a change in magnetic-pole location made whales strand. These were gray whales, not humpbacks.",
+    "citation": "Granger et al., Current Biology (2020)",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32097638/"
+  },
+  {
+    "category": "other",
+    "evidence": "Documented anomaly; cause not established",
+    "case": "Humpback whale between oceans",
+    "period_and_location": "2013 and 2017 · Colombia; 2022 · Zanzibar",
+    "observation": "Photos matched one male between breeding grounds about 13,046 km apart. That is the shortest surface distance between sightings, not a tracked route.",
+    "interpretation": "A real unusual movement; the timing between sightings is too broad to tie it to any one storm or earthquake, and the study did not establish a magnetic cause.",
+    "citation": "Kalashnikova et al., Royal Society Open Science (2024)",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631461/"
+  },
+  {
+    "category": "other",
+    "evidence": "Ecological association",
+    "case": "Humpbacks in the Southern Ocean",
+    "period_and_location": "Multiyear acoustic record · Atlantic sector",
+    "observation": "Humpback calls were tracked across years; presence changed during El Niño conditions in the study record.",
+    "interpretation": "Ocean conditions, sea ice, and prey are alternatives to a magnetic explanation. Calls indicate acoustic presence, not the route of each whale.",
+    "citation": "Schall et al., Communications Biology (2021)",
+    "source": "https://www.nature.com/articles/s42003-021-02332-6"
+  },
+  {
+    "category": "other",
+    "evidence": "Hypothetical example; no verified match",
+    "case": "California earthquake → European birds?",
+    "period_and_location": "No specific dated event identified · California and Europe",
+    "observation": "This example is a question, not a recorded case. I found no verified case of a California earthquake causing European birds to reverse migration.",
+    "interpretation": "Compare a defined local flight anomaly with dated events only after choosing the region and comparison window. USGS notes that unusual animal observations do not establish a reproducible earthquake signal.",
+    "citation": "USGS Earthquake Hazards Program",
+    "source": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy"
+  }
+]
