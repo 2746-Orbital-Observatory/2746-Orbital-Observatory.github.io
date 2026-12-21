@@ -1,0 +1,38 @@
+EARTH 2746 — JEREMY A. HENRY
+Observatory / Preservation edition
+Dated snapshot: 2026-12-20
+
+OPEN OFFLINE
+Extract the ZIP. Open index.html in a current browser. JavaScript enables the
+observatory and models; the thesis, transcript, JSON and text remain directly
+readable. Internet access is only needed for links to outside research. If a
+browser restricts local media captions, open film/narration.txt or captions.vtt.
+The Archive download link points to this ZIP and is not duplicated inside it.
+
+WHAT IS PRESERVED
+- Open source-viewable HTML/CSS/JavaScript with no required server or API.
+- Independent and combined models; sourced registers and a repeatability plan.
+- A PDF thesis with calculations, references and model assumptions.
+- A 69-second captioned picture cut, separate English caption file, chapter
+  text and narration script. This edition does not contain Jeremy’s voice.
+- The video renderer and the animation generator in _source/ and film/.
+- A dated record of the original assumptions, not a claim that the published
+  scenario happened or that the links will be online in 2150.
+
+HOW TO CHECK THE COMPONENTS
+Magnetic timeline: the illustrated endpoint and route in 2746 use an assumed
+constant rate and chosen direction, not a measured future trajectory.
+Spin setting: 0% adds no response; 100% adds the proposed full response across
+2027–2746. Intermediate settings scale the illustration, not a measured force.
+Snowfall: keep the historical station sample separate from the independent
+flurry-line extrapolation. See the thesis for the starting values and equation.
+Climate, wildlife and hazard records are separate observations or studies, not
+inputs that modify either projected year. The globe uses a Natural Earth
+coastline-derived mask. Original public evidence is linked and credited in the
+site and thesis; observations and figures are not reproduced as primary data.
+
+REBUILD OPTIONAL
+From the extracted folder: python _source/animation.py (run with its source
+checkout convention, with extracted HTML/CSS placed in a dist folder).
+The film renderer requires Python, Pillow, NumPy, DejaVu fonts and FFmpeg.
+The browser package already includes the built outputs.
