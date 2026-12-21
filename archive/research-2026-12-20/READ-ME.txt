@@ -1,0 +1,11 @@
+2746: Orbital Observatory | Research edition | 2026-12-20
+
+Evidence Only: PDF and 36-run ZIP.
+Assumptions Included: PDF and 1,623-run ZIP using the same 36 starting cases.
+Also included: the earlier 2,048-run connection scenario report and CSV/code
+archive and the three-page What Leads to What? summary.
+
+The original offline preservation edition is a separate, unchanged object.
+These are conditional scenario analyses, not predictions of eruption, collapse
+or polar relocation. The welcome film in this snapshot is captioned and
+does not contain Jeremy's voice.
