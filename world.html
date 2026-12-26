@@ -2,17 +2,17 @@
 <html lang="en">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Walk the observatory · 2746: Orbital Observatory</title>
-<link rel="stylesheet" href="world.css?v=deck-controls-5">
+<link rel="stylesheet" href="world.css?v=webxr-1">
 <main id="world">
 <canvas id="viewport" tabindex="0" aria-label="3D observatory. Use W A S D or the movement controls. Drag or use left and right arrows to look around. Press E near a station to open it."></canvas>
 <header class="world-head">
 <div class="world-brand"><a href="index.html?view=read" class="reader-link deck-reader-desktop">Read text &amp; data</a><p>2746: Orbital Observatory</p></div>
 <div class="deck-toolbar"><button id="deck-menu-toggle" class="deck-menu-toggle" type="button" aria-label="Observatory menu" aria-expanded="false" aria-controls="deck-actions"><span aria-hidden="true">☰</span><span>Menu</span></button>
-<nav id="deck-actions" class="world-actions" aria-label="Observatory controls"><button id="world-controls" type="button" aria-expanded="false" aria-controls="controls-tip">Controls</button><button id="directory-toggle" type="button" aria-expanded="false" aria-controls="station-directory">Station map</button><a href="index.html?view=read" class="reader-link deck-reader-mobile">Read text &amp; data</a></nav><button id="world-sound" class="deck-sound-desktop" type="button" aria-pressed="false">Sound: off</button></div>
+<nav id="deck-actions" class="world-actions" aria-label="Observatory controls"><button id="world-controls" type="button" aria-expanded="false" aria-controls="controls-tip">Controls</button><button id="world-vr" type="button" disabled aria-describedby="world-vr-status">Checking VR…</button><span id="world-vr-status" class="sr-only" role="status">Checking headset support.</span><button id="directory-toggle" type="button" aria-expanded="false" aria-controls="station-directory">Station map</button><a href="index.html?view=read" class="reader-link deck-reader-mobile">Read text &amp; data</a></nav><button id="world-sound" class="deck-sound-desktop" type="button" aria-pressed="false">Sound: off</button></div>
 </header>
 <section class="world-label"><span>OBSERVATION DECK</span><h1>Walk the observatory</h1><p id="world-help">Drag to look · WASD to walk · E to enter a station.</p></section>
 <aside class="controls-tip" id="controls-tip" hidden aria-labelledby="controls-tip-title">
-<h2 id="controls-tip-title">Look, walk, explore</h2>
+<h2 id="controls-tip-title">Look, walk, explore</h2><p><strong>Experimental WebXR:</strong> Desktop and mobile fallback checked; physical headset testing is pending. Use your headset boundary and normal comfort settings.</p>
 <p><strong>Mouse:</strong> Click and hold, then drag to look around. Use WASD or the on-screen arrows to walk.</p>
 <p><strong>Phone:</strong> Drag to look. Tap the floor to walk there, or hold an on-screen arrow. Pinch-to-zoom is off on the deck.</p>
 <p>Start with <strong>Globe guide</strong> in front of you.</p>
@@ -42,5 +42,6 @@
 </dialog>
 <noscript><p class="unsupported">This walkthrough needs JavaScript. <a href="index.html#combined">Use the standalone research models</a>.</p></noscript>
 </main>
-<script src="world.js?v=deck-controls-5" defer></script>
+<script src="world-xr.js?v=webxr-1" defer></script>
+<script src="world.js?v=webxr-1" defer></script>
 </html>
